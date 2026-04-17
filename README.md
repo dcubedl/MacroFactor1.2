@@ -67,3 +67,4 @@ To update any logo or rank badge, just replace the PNG file in `src/assets/` wit
 5. **AI recognition**: Nutritionix API or custom vision model
 6. **Deploy as PWA or React Native app**
 # MacroFactor1.2
+# MacroFactor1.21
