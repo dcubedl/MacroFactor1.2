@@ -68,3 +68,4 @@ To update any logo or rank badge, just replace the PNG file in `src/assets/` wit
 6. **Deploy as PWA or React Native app**
 # MacroFactor1.2
 # MacroFactor1.21
+# MacroFactor1.21
